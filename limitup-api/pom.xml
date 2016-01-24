@@ -39,6 +39,7 @@ OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
   <modules>
       <module>limitup-market-data-api</module>
+    <module>limitup-broker-api</module>
   </modules>
   
 </project>
