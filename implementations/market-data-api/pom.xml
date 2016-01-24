@@ -31,10 +31,14 @@ OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
   </parent>
 
   <groupId>com.limituptrading</groupId>
-  <artifactId>broker-api</artifactId>
-  <name>broker-api</name>
-  <description>API for connecting to a broker</description>
+  <artifactId>market-data-api</artifactId>
+  <name>market-data-api</name>
+  <description>API for connecting to a market data source</description>
   <packaging>pom</packaging>
-
+    
   
+  
+  <modules>
+        <module>ib-market-data-api-impl</module>
+    </modules>
 </project>
