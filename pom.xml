@@ -29,5 +29,7 @@ OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
     <module>LimitUpParent</module>
     <module>commons</module>
     <module>limitup-api</module>
+    <module>examples</module>
+    <module>implementations</module>
   </modules>
  </project>
