@@ -40,6 +40,7 @@ OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
   <modules>
     <module>sumzero-broker-api</module>
     <module>sumzero-market-data-api</module>
+    <module>sumzero-historical-data-api</module>
   </modules>
   
 </project>
