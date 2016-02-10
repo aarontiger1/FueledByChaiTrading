@@ -41,6 +41,7 @@ OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
     <module>sumzero-broker-api</module>
     <module>sumzero-market-data-api</module>
     <module>sumzero-historical-data-api</module>
+    <module>sumzero-real-time-bar-api</module>
   </modules>
   
 </project>
