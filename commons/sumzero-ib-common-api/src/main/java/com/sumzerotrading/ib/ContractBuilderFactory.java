@@ -44,6 +44,8 @@ public class ContractBuilderFactory {
             return new IndexContractBuilder();
         } else if( ticker instanceof CFDTicker ) {
             return new CFDContractBuilder();
+        } else if( ticker instanceof OptionTicker ) {
+            return new OptionContractBuilder();
         } else {
             throw new IllegalStateException( "Unsupported ticker type: " + ticker.getClass() );
         }
