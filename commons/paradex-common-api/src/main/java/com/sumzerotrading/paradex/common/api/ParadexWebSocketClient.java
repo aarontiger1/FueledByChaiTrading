@@ -4,6 +4,8 @@ import org.java_websocket.handshake.ServerHandshake;
 
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
+import com.sumzerotrading.websocket.AbstractWebSocketClient;
+import com.sumzerotrading.websocket.IWebSocketProcessor;
 
 public class ParadexWebSocketClient extends AbstractWebSocketClient {
 
