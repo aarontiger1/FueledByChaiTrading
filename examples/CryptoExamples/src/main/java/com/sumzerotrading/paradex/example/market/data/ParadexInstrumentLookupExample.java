@@ -23,9 +23,9 @@ import org.slf4j.LoggerFactory;
 
 import com.sumzerotrading.data.InstrumentDescriptor;
 import com.sumzerotrading.data.InstrumentType;
-import com.sumzerotrading.paradex.common.IParadexTickerRegistry;
 import com.sumzerotrading.paradex.common.ParadexTickerRegistry;
 import com.sumzerotrading.paradex.common.api.ParadexInstrumentLookup;
+import com.sumzerotrading.util.ITickerRegistry;
 
 public class ParadexInstrumentLookupExample {
 
@@ -44,7 +44,7 @@ public class ParadexInstrumentLookupExample {
             logger.info(d.toString());
         });
 
-        IParadexTickerRegistry registry = ParadexTickerRegistry.getInstance();
+        ITickerRegistry registry = ParadexTickerRegistry.getInstance();
         logger.info(registry.lookupByCommonSymbol("BTC").toString());
         logger.info(registry.lookupByBrokerSymbol("BTC-USD-PERP").toString());
 
