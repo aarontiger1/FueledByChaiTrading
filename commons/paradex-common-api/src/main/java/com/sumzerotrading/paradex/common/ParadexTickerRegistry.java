@@ -10,17 +10,18 @@ import com.sumzerotrading.data.Ticker;
 import com.sumzerotrading.paradex.ParadexTickerBuilder;
 import com.sumzerotrading.paradex.common.api.IParadexRestApi;
 import com.sumzerotrading.paradex.common.api.ParadexApiFactory;
+import com.sumzerotrading.util.ITickerRegistry;
 
-public class ParadexTickerRegistry implements ITickerBuilder, IParadexTickerRegistry {
+public class ParadexTickerRegistry implements ITickerBuilder, ITickerRegistry {
 
-    protected static IParadexTickerRegistry instace;
+    protected static ITickerRegistry instace;
     protected Map<String, Ticker> tickerMap = new HashMap<>();
     protected Map<String, Ticker> commonSymbolMap = new HashMap<>();
     protected Map<InstrumentDescriptor, Ticker> descriptorMap = new HashMap<>();
     protected IParadexRestApi restApi = ParadexApiFactory.getPublicApi();
     protected ITickerBuilder tickerBuilder = new ParadexTickerBuilder();
 
-    public static IParadexTickerRegistry getInstance() {
+    public static ITickerRegistry getInstance() {
         if (instace == null) {
             instace = new ParadexTickerRegistry();
         }
