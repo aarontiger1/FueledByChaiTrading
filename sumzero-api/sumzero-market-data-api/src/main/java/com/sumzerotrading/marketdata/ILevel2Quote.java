@@ -20,20 +20,26 @@ OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 package com.sumzerotrading.marketdata;
 
-import java.math.BigDecimal;
+import java.time.ZonedDateTime;
+
+import com.sumzerotrading.data.Ticker;
 
 /**
  * Level 2 quotes will implement this interface.
  * 
  * @author Rob Terpilowski
  */
-public interface ILevel2Quote extends IQuote {
+public interface ILevel2Quote {
+
+    public Ticker getTicker();
 
     /**
      * Gets the entire order book.
      * 
      * @return The entire order book.
      */
-    public IMarketDepthBook getMarketDepthBook();
+    public IOrderBook getOrderBook();
+
+    public ZonedDateTime getTimeStamp();
 
 }
